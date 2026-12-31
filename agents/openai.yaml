@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend"
+  short_description: "Design, build, critique, and verify user interfaces"
+  default_prompt: "Use $frontend to inspect this project and critique a rendered screen before proposing changes."
