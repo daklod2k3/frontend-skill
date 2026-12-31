@@ -48,3 +48,7 @@ npm test
 With no installed Playwright engine, local tests skip the browser integration case. To include it with an existing Chrome installation, run `FRONTEND_BROWSER=chrome npm test`. The [browser guide](references/browser.md) lists other renderers.
 
 [Skill instructions](SKILL.md) · [Design references](references/sources.md) · [Companion Project Flow skill](https://github.com/daklod2k3/project-flow)
+
+## License
+
+[MIT](LICENSE) © 2026 daklod2k3.
